@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 15
+names: ['Ayam Bakar', 'Ayam Betutu', 'Ayam Goreng', 'Ayam Pop', 'Bakso', 'Coto Makassar', 'Gado Gado', 'Gudeg', 'Nasi Goreng', 'Pempek', 'Rawon', 'Rendang', 'Sate Madura', 'Sate Padang', 'Soto']
+
+roboflow:
+  workspace: indra-setiawan-mn6j6
+  project: makanan-indo-detect-udjva-rqvai
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/indra-setiawan-mn6j6/makanan-indo-detect-udjva-rqvai/1
